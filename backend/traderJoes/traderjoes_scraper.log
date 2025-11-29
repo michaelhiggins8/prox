@@ -1,0 +1,150 @@
+2025-11-13 19:23:31,297 - INFO - Setting up Chrome driver...
+2025-11-13 19:23:31,297 - INFO - ====== WebDriver manager ======
+2025-11-13 19:23:32,631 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-13 19:23:32,790 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-13 19:23:32,860 - INFO - Driver [C:\Users\alsto\.wdm\drivers\chromedriver\win64\142.0.7444.162\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-13 19:23:36,708 - INFO - Chrome driver setup complete
+2025-11-13 19:23:36,708 - INFO - Navigating to https://www.traderjoes.com/home
+2025-11-13 19:23:42,033 - INFO - Setting location to ZIP: 60047
+2025-11-13 19:23:42,508 - INFO - Clicked location button
+2025-11-13 19:23:45,630 - INFO - Entered ZIP code: 60047
+2025-11-13 19:23:48,733 - INFO - Set store location
+2025-11-13 19:23:50,809 - INFO - Closed location modal
+2025-11-13 19:23:52,810 - INFO - Searching for: milk
+2025-11-13 19:23:52,900 - INFO - Clicked search button
+2025-11-13 19:23:54,997 - INFO - Entered search query: milk
+2025-11-13 19:23:58,045 - INFO - Scraping product cards...
+2025-11-13 19:23:58,070 - INFO - Found 10 product cards
+2025-11-13 19:23:58,160 - INFO - Scraped product 1/10: Organic Milk A2/A2
+2025-11-13 19:23:58,220 - INFO - Scraped product 2/10: Spanish Sheep Milk Cheese with Quince Jam
+2025-11-13 19:23:58,310 - INFO - Scraped product 3/10: Crunchy Milk Chocolate & Sea Salt Thins
+2025-11-13 19:23:58,354 - INFO - Scraped product 4/10: Coconut Lime Quinoa
+2025-11-13 19:23:58,398 - INFO - Scraped product 5/10: 1 Minute Lentil Salad
+2025-11-13 19:23:58,440 - INFO - Scraped product 6/10: Pumpkin Pie Milkshake
+2025-11-13 19:23:58,487 - INFO - Scraped product 7/10: Fearless Flyer Thanksgiving Guide
+2025-11-13 19:23:58,535 - INFO - Scraped product 8/10: Two Sides of the Chocolate Coin
+2025-11-13 19:23:58,581 - INFO - Scraped product 9/10: Milkshake Contest
+2025-11-13 19:23:58,625 - INFO - Scraped product 10/10: Official Rules: Milkshake Contest
+2025-11-13 19:23:58,625 - INFO - Successfully scraped 10 products
+2025-11-13 19:24:00,877 - INFO - Browser closed
+2025-11-13 20:39:18,345 - INFO - 
+==================================================
+2025-11-13 20:39:18,347 - INFO - Searching for: milk
+2025-11-13 20:39:18,348 - INFO - ==================================================
+2025-11-13 20:39:18,348 - INFO - Setting up Chrome driver...
+2025-11-13 20:39:18,349 - INFO - Using Oxylabs proxy: pr.oxylabs.io:7777
+2025-11-13 20:39:18,349 - INFO - ====== WebDriver manager ======
+2025-11-13 20:39:21,339 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-13 20:39:21,457 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-13 20:39:21,524 - INFO - Driver [C:\Users\alsto\.wdm\drivers\chromedriver\win64\142.0.7444.162\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-13 20:39:24,893 - INFO - Chrome driver setup complete
+2025-11-13 20:39:24,893 - INFO - Navigating to https://www.traderjoes.com/home
+2025-11-13 20:39:29,716 - INFO - Setting location to ZIP: 60047
+2025-11-13 20:39:30,172 - INFO - Clicked location button
+2025-11-13 20:39:33,305 - INFO - Entered ZIP code: 60047
+2025-11-13 20:39:36,436 - INFO - Set store location
+2025-11-13 20:39:38,665 - INFO - Closed location modal
+2025-11-13 20:39:40,668 - INFO - Searching for: milk
+2025-11-13 20:39:40,763 - INFO - Clicked search button
+2025-11-13 20:39:42,920 - INFO - Entered search query: milk
+2025-11-13 20:39:45,987 - INFO - Scraping product cards...
+2025-11-13 20:39:46,007 - INFO - Found 10 product cards
+2025-11-13 20:39:46,079 - INFO - Scraped product 1/10: Organic Milk A2/A2
+2025-11-13 20:39:46,160 - INFO - Scraped product 2/10: Spanish Sheep Milk Cheese with Quince Jam
+2025-11-13 20:39:46,229 - INFO - Scraped product 3/10: Crunchy Milk Chocolate & Sea Salt Thins
+2025-11-13 20:39:46,271 - INFO - Scraped product 4/10: Coconut Lime Quinoa
+2025-11-13 20:39:46,305 - INFO - Scraped product 5/10: 1 Minute Lentil Salad
+2025-11-13 20:39:46,340 - INFO - Scraped product 6/10: Pumpkin Pie Milkshake
+2025-11-13 20:39:46,375 - INFO - Scraped product 7/10: Fearless Flyer Thanksgiving Guide
+2025-11-13 20:39:46,412 - INFO - Scraped product 8/10: Two Sides of the Chocolate Coin
+2025-11-13 20:39:46,449 - INFO - Scraped product 9/10: Milkshake Contest
+2025-11-13 20:39:46,484 - INFO - Scraped product 10/10: Official Rules: Milkshake Contest
+2025-11-13 20:39:46,484 - INFO - Successfully scraped 10 products
+2025-11-13 20:39:46,484 - INFO - Waiting before next search...
+2025-11-13 20:39:51,486 - INFO - 
+==================================================
+2025-11-13 20:39:51,486 - INFO - Searching for: bread
+2025-11-13 20:39:51,487 - INFO - ==================================================
+2025-11-13 20:39:51,488 - INFO - Navigating to https://www.traderjoes.com/home
+2025-11-13 20:39:54,784 - INFO - Setting location to ZIP: 60047
+2025-11-13 20:39:54,975 - INFO - Clicked location button
+2025-11-13 20:39:58,072 - INFO - Entered ZIP code: 60047
+2025-11-13 20:40:01,186 - INFO - Set store location
+2025-11-13 20:40:03,305 - INFO - Closed location modal
+2025-11-13 20:40:05,306 - INFO - Searching for: bread
+2025-11-13 20:40:05,395 - INFO - Clicked search button
+2025-11-13 20:40:07,543 - INFO - Entered search query: bread
+2025-11-13 20:40:10,623 - INFO - Scraping product cards...
+2025-11-13 20:40:10,667 - INFO - Found 10 product cards
+2025-11-13 20:40:10,723 - INFO - Scraped product 1/10: Sliced Apple Cinnamon Sourdough Bread
+2025-11-13 20:40:10,771 - INFO - Scraped product 2/10: Cinnamon Swirl Bread Sliced
+2025-11-13 20:40:10,815 - INFO - Scraped product 3/10: Simit Turkish Sesame Bread
+2025-11-13 20:40:10,849 - INFO - Scraped product 4/10: Tropical Banana Bread
+2025-11-13 20:40:10,883 - INFO - Scraped product 5/10: Cheesy Jalapeño Beer Bread
+2025-11-13 20:40:10,920 - INFO - Scraped product 6/10: Vegan Banana Bread Waffles
+2025-11-13 20:40:10,955 - INFO - Scraped product 7/10: Fearless Flyer Thanksgiving Guide
+2025-11-13 20:40:10,991 - INFO - Scraped product 8/10: Stir! Bake! Eat! Pumpkin Bread & Muffin Mix, Vol. 18
+2025-11-13 20:40:11,025 - INFO - Scraped product 9/10: Tackling Taco Monkey Bread
+2025-11-13 20:40:11,079 - INFO - Scraped product 10/10: The Best Pumpkin Bars, Bar None
+2025-11-13 20:40:11,079 - INFO - Successfully scraped 10 products
+2025-11-13 20:40:11,080 - INFO - Waiting before next search...
+2025-11-13 20:40:16,081 - INFO - 
+==================================================
+2025-11-13 20:40:16,081 - INFO - Searching for: eggs
+2025-11-13 20:40:16,082 - INFO - ==================================================
+2025-11-13 20:40:16,083 - INFO - Navigating to https://www.traderjoes.com/home
+2025-11-13 20:40:19,396 - INFO - Setting location to ZIP: 60047
+2025-11-13 20:40:19,580 - INFO - Clicked location button
+2025-11-13 20:40:22,793 - INFO - Entered ZIP code: 60047
+2025-11-13 20:40:25,970 - INFO - Set store location
+2025-11-13 20:40:28,073 - INFO - Closed location modal
+2025-11-13 20:40:30,075 - INFO - Searching for: eggs
+2025-11-13 20:40:30,162 - INFO - Clicked search button
+2025-11-13 20:40:32,316 - INFO - Entered search query: eggs
+2025-11-13 20:40:35,393 - INFO - Scraping product cards...
+2025-11-13 20:40:35,408 - INFO - Found 9 product cards
+2025-11-13 20:40:35,459 - INFO - Scraped product 1/9: Organic Pasture Raised Large Brown Eggs
+2025-11-13 20:40:35,508 - INFO - Scraped product 2/9: Kramer Farms Cage Free Hard-Boiled Eggs
+2025-11-13 20:40:35,552 - INFO - Scraped product 3/9: Bacon & Eggs Shaped Sweet Gummy Candies
+2025-11-13 20:40:35,588 - INFO - Scraped product 4/9: Soy Eggs
+2025-11-13 20:40:35,622 - INFO - Scraped product 5/9: Cobb Salad Stuffed Eggs
+2025-11-13 20:40:35,657 - INFO - Scraped product 6/9: Potato Pancakes with Asparagus & Poached Eggs
+2025-11-13 20:40:35,691 - INFO - Scraped product 7/9: How To Dye Eggs Naturally With Trader Joe's Products
+2025-11-13 20:40:35,725 - INFO - Scraped product 8/9: How to Properly Poach an Egg
+2025-11-13 20:40:35,794 - INFO - Scraped product 9/9: Product Information
+2025-11-13 20:40:35,794 - INFO - Successfully scraped 9 products
+2025-11-13 20:40:35,795 - INFO - Waiting before next search...
+2025-11-13 20:40:40,795 - INFO - 
+==================================================
+2025-11-13 20:40:40,795 - INFO - Searching for: cheese
+2025-11-13 20:40:40,797 - INFO - ==================================================
+2025-11-13 20:40:40,797 - INFO - Navigating to https://www.traderjoes.com/home
+2025-11-13 20:40:44,031 - INFO - Setting location to ZIP: 60047
+2025-11-13 20:40:44,241 - INFO - Clicked location button
+2025-11-13 20:40:47,416 - INFO - Entered ZIP code: 60047
+2025-11-13 20:40:50,525 - INFO - Set store location
+2025-11-13 20:40:52,632 - INFO - Closed location modal
+2025-11-13 20:40:54,633 - INFO - Searching for: cheese
+2025-11-13 20:40:54,720 - INFO - Clicked search button
+2025-11-13 20:40:56,820 - INFO - Entered search query: cheese
+2025-11-13 20:40:59,904 - INFO - Scraping product cards...
+2025-11-13 20:40:59,935 - INFO - Found 10 product cards
+2025-11-13 20:40:59,997 - INFO - Scraped product 1/10: Organic Plain Cream Cheese Spread
+2025-11-13 20:41:00,060 - INFO - Scraped product 2/10: Cream Cheese
+2025-11-13 20:41:00,107 - INFO - Scraped product 3/10: Reusable Bag, Cheese Adventures
+2025-11-13 20:41:00,189 - INFO - Scraped product 4/10: Calabrian Chili & Double-Cheese Pizza
+2025-11-13 20:41:00,239 - INFO - Scraped product 5/10: EBTB Cheddar Cheese Twists
+2025-11-13 20:41:00,281 - INFO - Scraped product 6/10: Sweet & Spicy Pimento Grilled Cheese
+2025-11-13 20:41:00,316 - INFO - Scraped product 7/10: Fearless Flyer Thanksgiving Guide
+2025-11-13 20:41:00,351 - INFO - Scraped product 8/10: Just Here for the Cheese
+2025-11-13 20:41:00,426 - INFO - Scraped product 9/10: The Great Grilled Cheese Contest
+2025-11-13 20:41:00,466 - INFO - Scraped product 10/10: Once Upon A Cheese Puff...
+2025-11-13 20:41:00,466 - INFO - Successfully scraped 10 products
+2025-11-13 20:41:00,471 - INFO - Saved 39 products to traderjoes_all_products.csv
+2025-11-13 20:41:01,398 - INFO - Inserted 39 rows into flyer_deals.
+2025-11-13 20:41:01,400 - INFO - 
+==================================================
+2025-11-13 20:41:01,400 - INFO - SCRAPING COMPLETE
+2025-11-13 20:41:01,401 - INFO - Total products scraped: 39
+2025-11-13 20:41:01,401 - INFO - ==================================================
+2025-11-13 20:41:03,718 - INFO - Browser closed
